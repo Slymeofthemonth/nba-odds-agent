@@ -1,0 +1,12 @@
+{
+  "name": "test-client",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "dependencies": {
+    "x402-fetch": "latest",
+    "viem": "^2.0.0"
+  }
+}
